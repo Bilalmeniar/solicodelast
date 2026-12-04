@@ -30,3 +30,10 @@ function trouverMax(tableau){
  console.log("Moyenne : " + moyenne + " / 20");
  console.log("Meilleure note : " + noteMax + " / 20");
 
+ function calculerTotal(prixUnitaire, quantité){
+    return prixUnitaire*quantité;
+ }
+
+ let Prix = calculerTotal(25, 4);
+ console.log("Total calculé : " + Prix + " dh");
+
